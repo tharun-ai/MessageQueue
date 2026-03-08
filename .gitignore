@@ -1,0 +1,32 @@
+# Build results
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+
+# Visual Studio files
+*.user
+*.suo
+*.cache
+*.log
+
+# VS Code settings
+.vscode/
+
+# Resharper / Rider
+*.DotSettings.user
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Publish profiles
+*.pubxml
+*.publishproj
+
+# Azure artifacts cache
+.nuget/
